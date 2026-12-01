@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class AdministrateApplication {
+public class AppBase {
 
     public static void main(String[] args) {
-        SpringApplication.run(AdministrateApplication.class, args);
+        SpringApplication.run(AppBase.class, args);
     }
 
 }

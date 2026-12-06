@@ -75,3 +75,11 @@ administrate/
 │   └── bugs/, payments/, ... # mirror the main packages
 └── resources/application-test.yml
 
+installations 
+1. Docker Desktop
+2. Makefile for commands
+
+
+pending:
+[x] Write a docker-compose.yml with services for the backend Redis (or RabbitMQ) and an S3-compatible store such as MinIO
+pre-commit hooks

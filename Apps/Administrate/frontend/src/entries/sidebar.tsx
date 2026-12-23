@@ -8,7 +8,11 @@ const rootElement = document.getElementById('sidebar-root');
 if (rootElement){
     createRoot(rootElement).render(
         <React.StrictMode>
-            <Sidebar/>
+            <Sidebar
+                csrfToken={rootElement.dataset.csrfToken}
+                csrfParameter={rootElement.dataset.csrfParam ?? "_csrf"
+            }
+            />
         </React.StrictMode>
     )
 }

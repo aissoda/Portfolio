@@ -1,4 +1,4 @@
-.PHONY: up down test lint check run fix
+.PHONY: up down run flint fdev fbuild
 
 up:
 	docker compose up -d
@@ -9,16 +9,12 @@ down:
 run:
 	.\mvnw spring-boot:run
 
-test:
-	.\mvnw test
-	cd frontend && npm test
+flint:
+	npm --prefix $(FRONTEND) run lint
 
-lint:
-	.\mvnw spotless:check
-	cd frontend && npm run lint
+fdev:
+	npm --prefix $(FRONTEND) run dev
 
-fix:
-	.\mvnw -q spotless:apply
-	cd frontend && npm run lint:fix
 
-check: lint test
+fbuild:
+	npm --prefix $(FRONTEND) run build

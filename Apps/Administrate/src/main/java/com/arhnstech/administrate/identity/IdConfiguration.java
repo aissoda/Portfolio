@@ -22,7 +22,12 @@ public class IdConfiguration {
     @Bean
     SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception{
         http.authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/login","/css/**", "/js/**","/images/**")
+                        .requestMatchers(
+                                "/login",
+                                "/css/**",
+                                "/js/**",
+                                "/img/**",
+                                "/app/**")
                         .permitAll()
                         .anyRequest()
                         .authenticated()

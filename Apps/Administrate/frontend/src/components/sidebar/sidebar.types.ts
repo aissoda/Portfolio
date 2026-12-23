@@ -8,5 +8,7 @@ export type  SidebarItem = {
 };
 
 export type SidebarSection = {
+    label?: string;
+    shortLabel?: string;
     items: SidebarItem[];
 }

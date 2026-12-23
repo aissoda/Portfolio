@@ -25,7 +25,16 @@ export default function SidebarItem({item,collapsed,currentPath}: SidebarItemPro
 
                 <Icon size={21} strokeWidth={1.8} aria-hidden={true}/>
 
-                {!collapsed && (<span className="sidebar-label">{item.label}</span> )}
+                <span className="sidebar-label">{item.label}</span>
+
+                {collapsed && (
+                    <span
+                        className="sidebar-tooltip"
+                        role="tooltip"
+                        aria-hidden="true">
+                        {item.label}
+                    </span>
+                )}
 
             </a>
         </li>

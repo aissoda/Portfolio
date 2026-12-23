@@ -18,16 +18,16 @@ export const sidebarSection: SidebarSection[] = [
                 description: "Monitor dashboard tasks."
             },
             {
-                label:"Payment",
-                icon: Wallet,
-                href:"/payment",
-                description: "Manage user payments"
-            },
-            {
                 label:"Applications",
                 icon: Box,
                 href:"/apps",
                 description: "Manage applications"
+            },
+            {
+                label:"Payment",
+                icon: Wallet,
+                href:"/payment",
+                description: "Manage user payments"
             },
             {
                 label:"Users",

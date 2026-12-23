@@ -4,14 +4,23 @@
       th:replace="~{layout/base :: html(
         title=~{::title},
         content=~{::content},
-        thisCss=~{::thisCss},
-        thisJs=~{::thisJs}
+        thisCss=~{},
+        thisJs=~{},
+        showSidebar=true
       )}">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Administrate | Home</title>
 </head>
-<body>
 
+<body>
+<th:block th:fragment="content">
+    <h1>Dashboard</h1>
+
+    <p>
+        Welcome,
+        <span th:text="${email}"/>
+    </p>
+</th:block>
 </body>
 </html>

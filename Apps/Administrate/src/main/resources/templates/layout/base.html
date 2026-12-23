@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title th:replace="${title}">
+        Administrate · Home
+    </title>
+    <!--Global CSS-->
+    <link rel="stylesheet"
+          th:href="@{/css/base.css}">
+    <link rel="stylesheet"
+          th:href="@{/css/sidebar.css}">
+    <link rel="stylesheet"
+          th:href="@{/css/treebg.css}">
+
+    <!--individual CSS-->
+
+    <th:block th:replace="${thisCss} ?: ~{}">
+    </th:block>
+</head>
+
+<body>
+    <!--Background-->
+    <canvas id="tree-background"></canvas>
+
+    <!--Sidebar React Mount-->
+    <div id="sidebar-root"></div>
+
+    <!--Main content-->
+    <main id="content" class="content">
+
+        <th:block th:replace="${content}"></th:block>
+
+    </main>
+
+    <!--Global JS-->
+    <script th:src="@{/js/script.js}"></script>
+    <script th:src="@{/js/treebg.js}"></script>
+
+    <script type="module"
+            th:src="@{/app/sidebar.js}">
+    </script>
+
+
+
+    <!--Individual JS-->
+    <th:block th:replace="${thisJs} ?: ~{}"></th:block>
+
+</body>
+</html>

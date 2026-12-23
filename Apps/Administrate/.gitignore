@@ -32,4 +32,16 @@ build/
 ### VS Code ###
 .vscode/
 
-node_modules
+## Java/Maven
+# Java/Maven
+target/
+out/
+
+# Node
+node_modules/
+frontend/dist/
+dist/
+
+# Environment
+.env
+.env.*

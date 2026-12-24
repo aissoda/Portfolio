@@ -1,0 +1,141 @@
+:root {
+    --admin-background: #070909;
+    --admin-panel: rgba(13, 17, 15, 0.78);
+    --admin-border: rgba(183, 217, 140, 0.18);
+    --admin-text: #e8eee5;
+    --admin-muted: #89958a;
+    --admin-accent: #b7d98c;
+}
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+    background: var(--admin-background);
+    color: var(--admin-text);
+}
+
+body {
+    overflow-x: hidden;
+}
+
+#tree-background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    opacity: 0.65;
+}
+
+#tree-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.admin-layout {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+}
+
+.admin-layout,
+.auth-layout {
+    position: relative;
+    z-index: 1;
+}
+
+.admin-sidebar {
+    position: fixed;
+    top: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+    z-index: 10;
+    width: 250px;
+    padding: 1.2rem;
+    border: 1px solid var(--admin-border);
+    border-radius: 22px;
+    background: rgba(9, 13, 11, 0.82);
+    backdrop-filter: blur(18px);
+}
+
+.admin-content {
+    position: relative;
+    z-index: 2;
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 2rem;
+}
+
+.admin-panel {
+    border: 1px solid var(--admin-border);
+    border-radius: 18px;
+    background: var(--admin-panel);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.24);
+}
+
+.admin-card {
+    padding: 1.5rem;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 0.9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(183, 217, 140, 0.1);
+}
+
+.admin-table th {
+    color: var(--admin-accent);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+@media (max-width: 900px) {
+    .admin-sidebar {
+        width: 210px;
+    }
+
+    .admin-content {
+        width: calc(100% - 210px);
+        margin-left: 210px;
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 650px) {
+    .admin-sidebar {
+        position: relative;
+        top: auto;
+        bottom: auto;
+        left: auto;
+        width: auto;
+        margin: 0.75rem;
+    }
+
+    .admin-layout {
+        display: block;
+    }
+
+    .admin-content {
+        width: auto;
+        margin-left: 0;
+        padding: 0.75rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #tree-background {
+        opacity: 0.35;
+    }
+}

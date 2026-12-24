@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.admin-layout {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+
+    min-height: 100dvh;
+
+    background: transparent;
+}
+
+.content {
+    min-width: 0;
+    padding: 32px;
+}

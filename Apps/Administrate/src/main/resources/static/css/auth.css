@@ -2,7 +2,7 @@
     display: grid;
     min-height: 100dvh;
     place-items: center;
-    background: transparent;
+    background: #ecf0f1;
 }
 
 .auth-content {
@@ -17,7 +17,7 @@
     padding: 32px;
     border: 1px solid #e9e9ee;
     border-radius: 12px;
-    background: #ffffff;
+    background: #9AECDB;
     box-shadow: 0 12px 32px rgb(0 0 0 / 8%);
 }
 

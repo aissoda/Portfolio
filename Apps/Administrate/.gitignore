@@ -45,3 +45,31 @@ dist/
 # Environment
 .env
 .env.*
+!.env.example
+
+# Secrets and signing files
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Logs, caches and coverage
+logs/
+*.log
+coverage/
+*.tsbuildinfo
+.eslintcache
+.vite/
+
+# Compiled Java classes
+*.class
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Frontend build output copied into Spring static assets
+/src/main/resources/static/app/

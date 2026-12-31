@@ -6,9 +6,11 @@ import { useSidebar} from "../../hooks/useSidebar.ts";
 type SidebarProps = {
     csrfToken?: string;
     csrfParameter : string;
+    userName: string;
+    userEmail: string;
 };
 
-export default function Sidebar({csrfToken,csrfParameter}:SidebarProps){
+export default function Sidebar({csrfToken,csrfParameter,userName,userEmail}:SidebarProps){
 
     const {collapsed, toggleSidebar}= useSidebar();
 
@@ -27,6 +29,8 @@ export default function Sidebar({csrfToken,csrfParameter}:SidebarProps){
                 collapsed={collapsed}
                 csrfToken={csrfToken}
                 csrfParameter={csrfParameter}
+                userName={userName}
+                userEmail={userEmail}
             />
         </aside>
     )

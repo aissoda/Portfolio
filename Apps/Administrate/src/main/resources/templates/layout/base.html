@@ -34,9 +34,11 @@
     <div id="sidebar-root"
          th:if="${showSidebar}"
          th:attr="
-         data-csrf-token=${_csrf.token},
-         data-csrf-param=${_csrf.parameterName}"
-    ></div>
+        data-csrf-token=${_csrf.token},
+        data-csrf-param=${_csrf.parameterName},
+        data-user-email=${#authentication.name},
+        data-user-name=${#authentication.name}">
+    </div>
 
     <!--Main content-->
     <main id="content" th:class="${showSidebar} ? 'content' : 'auth-content'">

@@ -18,11 +18,19 @@ public class DatabaseUserDetailsService implements UserDetailsService {
 
     @Override
     public UserDetails loadUserByUsername(String email) throws UsernameNotFoundException {
-        String processedEmail = email.strip().toLowerCase(Locale.ROOT);
+        String processedEmail;
+
+        try{
+            processedEmail = UserUtil.normalizeEmail(email);
+        } catch(IllegalArgumentException ex){
+            throw userNotFound();
+        }
 
         UserAccount account = userRepository.findByEmail(processedEmail).orElseThrow(this::userNotFound);
 
-        return new UserPrincipal(account);
+        return userRepository.findByEmail(processedEmail)
+                .map(UserPrincipal::new)
+                .orElseThrow(this::userNotFound);
     }
 
     private UsernameNotFoundException userNotFound() {

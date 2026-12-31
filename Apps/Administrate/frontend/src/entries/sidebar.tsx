@@ -10,8 +10,9 @@ if (rootElement){
         <React.StrictMode>
             <Sidebar
                 csrfToken={rootElement.dataset.csrfToken}
-                csrfParameter={rootElement.dataset.csrfParam ?? "_csrf"
-            }
+                csrfParameter={rootElement.dataset.csrfParam ?? "_csrf"}
+                userName={rootElement.dataset.userName ?? "Admin"}
+                userEmail={rootElement.dataset.userEmail ?? ""}
             />
         </React.StrictMode>
     )

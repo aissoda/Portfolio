@@ -8,7 +8,7 @@ public final class UserUtil {
     private UserUtil() {}
 
     public static String normalizeEmail (String emailInput){
-        if(emailInput == null || emailInput.isEmpty()){
+        if(emailInput == null || emailInput.isBlank()){
             throw new IllegalArgumentException("Please enter a valid email!");
         }
 

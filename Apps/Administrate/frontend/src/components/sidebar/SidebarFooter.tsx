@@ -5,13 +5,15 @@ type SidebarFooterProps={
     collapsed: boolean;
     csrfToken?: string;
     csrfParameter:string
-}
+    userName: string;
+    userEmail: string;
+};
 
-export default function SidebarFooter({collapsed,csrfToken,csrfParameter}:SidebarFooterProps){
+export default function SidebarFooter({collapsed,csrfToken,csrfParameter,userName,userEmail}:SidebarFooterProps){
     return(
         <footer className="sidebar-footer">
             <div className="sidebar-footer-row">
-            <UserProfile collapsed={collapsed} name="Admin" email="admin"/>
+            <UserProfile collapsed={collapsed} name={userName} email={userEmail}/>
 
             <form action ="/logout" method="post">
                 {csrfToken && (

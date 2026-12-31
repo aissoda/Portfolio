@@ -4,6 +4,9 @@ import jakarta.transaction.Transactional;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
+import java.time.Instant;
+import java.util.UUID;
+
 
 @Service
 @Transactional
@@ -34,6 +37,13 @@ public class UserAccountService {
         if ( userRepository.existsByEmail(UserUtil.normalizeEmail(emailInput))){
             throw new IllegalArgumentException("Email already exist, use another email!");
         }
+    }
+
+    public void loginSuccess(UUID userId, Instant loginTime){
+        UserAccount account = userRepository.findById(userId)
+                .orElseThrow(() -> new IllegalStateException("User account not found"));
+
+        account.recordLogin(loginTime);
     }
 
 }

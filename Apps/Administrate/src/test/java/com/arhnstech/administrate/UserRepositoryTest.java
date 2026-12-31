@@ -1,14 +1,13 @@
 package com.arhnstech.administrate;
 
-import com.arhnstech.administrate.identity.Role;
-import com.arhnstech.administrate.identity.UserAccount;
-import com.arhnstech.administrate.identity.UserRepository;
+import com.arhnstech.administrate.identity.domain.Role;
+import com.arhnstech.administrate.identity.domain.UserAccount;
+import com.arhnstech.administrate.identity.persistence.UserRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;
 import org.springframework.boot.jdbc.test.autoconfigure.AutoConfigureTestDatabase;
 import org.springframework.boot.jpa.test.autoconfigure.TestEntityManager;
-import org.springframework.boot.testcontainers.context.ImportTestcontainers;
 import org.springframework.context.annotation.Import;
 import org.springframework.dao.DataIntegrityViolationException;
 

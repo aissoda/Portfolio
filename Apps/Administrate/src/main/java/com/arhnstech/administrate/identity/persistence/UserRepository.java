@@ -1,5 +1,6 @@
-package com.arhnstech.administrate.identity;
+package com.arhnstech.administrate.identity.persistence;
 
+import com.arhnstech.administrate.identity.domain.UserAccount;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

@@ -1,4 +1,4 @@
-package com.arhnstech.administrate.web;
+package com.arhnstech.administrate.web.dashboard;
 
 import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Controller;
@@ -11,7 +11,7 @@ public class DashBoardController {
     @GetMapping("/dashboard")
     public String dashboard(Authentication authentication, Model model){
         model.addAttribute("email", authentication.getName());
-        return "adminview/dashboard";
+        return "dashboard/dashboard";
     }
 
 }

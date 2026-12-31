@@ -1,4 +1,4 @@
-package com.arhnstech.administrate.identity;
+package com.arhnstech.administrate.identity.domain;
 
 public enum UserStatus {
     ACTIVE,

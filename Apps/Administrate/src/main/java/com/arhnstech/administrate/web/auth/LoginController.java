@@ -1,4 +1,4 @@
-package com.arhnstech.administrate.web;
+package com.arhnstech.administrate.web.auth;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;

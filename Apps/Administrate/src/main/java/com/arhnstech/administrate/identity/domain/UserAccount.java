@@ -1,5 +1,6 @@
-package com.arhnstech.administrate.identity;
+package com.arhnstech.administrate.identity.domain;
 
+import com.arhnstech.administrate.identity.UserUtil;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

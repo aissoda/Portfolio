@@ -1,5 +1,8 @@
-package com.arhnstech.administrate.identity;
+package com.arhnstech.administrate.identity.security;
 
+import com.arhnstech.administrate.identity.domain.Role;
+import com.arhnstech.administrate.identity.domain.UserAccount;
+import com.arhnstech.administrate.identity.domain.UserStatus;
 import org.jspecify.annotations.Nullable;
 import org.springframework.security.core.CredentialsContainer;
 import org.springframework.security.core.GrantedAuthority;

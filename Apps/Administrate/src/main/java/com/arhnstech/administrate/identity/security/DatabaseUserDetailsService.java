@@ -1,11 +1,11 @@
-package com.arhnstech.administrate.identity;
+package com.arhnstech.administrate.identity.security;
 
+import com.arhnstech.administrate.identity.UserUtil;
+import com.arhnstech.administrate.identity.persistence.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
-
-import java.util.Locale;
 
 @Service
 public class DatabaseUserDetailsService implements UserDetailsService {
@@ -25,8 +25,6 @@ public class DatabaseUserDetailsService implements UserDetailsService {
         } catch(IllegalArgumentException ex){
             throw userNotFound();
         }
-
-        UserAccount account = userRepository.findByEmail(processedEmail).orElseThrow(this::userNotFound);
 
         return userRepository.findByEmail(processedEmail)
                 .map(UserPrincipal::new)

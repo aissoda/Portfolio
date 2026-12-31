@@ -1,9 +1,9 @@
 package com.arhnstech.administrate;
 
-import com.arhnstech.administrate.identity.Role;
-import com.arhnstech.administrate.identity.UserAccount;
-import com.arhnstech.administrate.identity.UserAccountService;
-import com.arhnstech.administrate.identity.UserRepository;
+import com.arhnstech.administrate.identity.domain.Role;
+import com.arhnstech.administrate.identity.domain.UserAccount;
+import com.arhnstech.administrate.identity.service.UserAccountService;
+import com.arhnstech.administrate.identity.persistence.UserRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -131,7 +131,7 @@ public class SessionLoginIntegrationTest {
 
         UserAccount after = userRepository.findByEmail(email).orElseThrow();
 
-        assertThat(after.getLastLoginDate() != null);
+        assertThat(after.getLastLoginDate()).isNotNull();
 
     }
 }

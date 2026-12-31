@@ -1,5 +1,6 @@
-package com.arhnstech.administrate.identity;
+package com.arhnstech.administrate.identity.security;
 
+import com.arhnstech.administrate.identity.service.UserAccountService;
 import org.springframework.context.event.EventListener;
 import org.springframework.security.authentication.event.AuthenticationSuccessEvent;
 import org.springframework.stereotype.Component;

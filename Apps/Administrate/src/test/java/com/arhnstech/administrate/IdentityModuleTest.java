@@ -1,6 +1,5 @@
 package com.arhnstech.administrate;
 
-import com.arhnstech.administrate.identity.UserAccountService;
 import com.arhnstech.administrate.identity.UserUtil;
 import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.*;
